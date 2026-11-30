@@ -1,0 +1,151 @@
+/* ===== Page ===== */
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: "Trebuchet MS", Arial, sans-serif;
+  background: linear-gradient(135deg, #f6d8a8, #e8a165);
+  color: #4a2c17;
+  transition: filter 0.6s, transform 0.6s;
+}
+
+.card {
+  background: #fffaf2;
+  max-width: 560px;
+  width: 90%;
+  padding: 28px;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(74, 44, 23, 0.25);
+  text-align: center;
+}
+
+h1 {
+  margin: 0 0 4px;
+  color: #a0461d;
+}
+
+.subtitle {
+  margin-top: 0;
+  font-style: italic;
+}
+
+/* ===== Plate ===== */
+.plate {
+  width: 220px;
+  height: 220px;
+  margin: 16px auto;
+  border-radius: 50%;
+  background: white;
+  border: 10px solid #e3c9a8;
+  box-shadow: inset 0 0 20px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-content: center;
+  gap: 2px;
+  padding: 20px;
+  box-sizing: border-box;
+  font-size: 28px;
+  overflow: hidden;
+}
+
+/* ===== Fullness meter ===== */
+.meter {
+  height: 22px;
+  background: #eee2d3;
+  border-radius: 11px;
+  overflow: hidden;
+}
+
+.meter-fill {
+  height: 100%;
+  width: 0%;
+  background-color: #6a994e;
+  transition: width 0.3s, background-color 0.3s;
+}
+
+.fullness-text {
+  margin: 6px 0;
+  font-weight: bold;
+}
+
+.message {
+  font-size: 1.2rem;
+  min-height: 1.5em;
+}
+
+/* ===== Buttons ===== */
+.menu {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin: 16px 0;
+}
+
+/* TODO 2a: Style .food-btn
+   - padding of 12px, font-size 1rem
+   - no border, rounded corners (border-radius: 12px)
+   - a warm background color (try #f2b04a)
+   - cursor: pointer
+   - transition: transform 0.15s, background 0.15s;              */
+.food-btn {
+  padding: 12px;
+  font-size: 1rem;
+  background-color: #f2b04a;
+  cursor: pointer;
+  transition: transform 0.15s;
+  background: 0.15s;
+}
+
+/* TODO 2b: Style .food-btn:hover
+   - make the background a little darker (try #e8952b)
+   - make it grow slightly: transform: scale(1.05);              */
+.food-btn:hover {
+  background-color: #e8952b;
+  transform: scale(1.05);
+}
+
+.food-btn:disabled {
+  background: #ccc;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.reset-btn {
+  padding: 10px 18px;
+  font-size: 1rem;
+  border: 2px solid #a0461d;
+  border-radius: 12px;
+  background: transparent;
+  color: #a0461d;
+  cursor: pointer;
+}
+
+.reset-btn:hover {
+  background: #a0461d;
+  color: white;
+}
+
+/* ===== FOOD COMA mode (added by JavaScript) ===== */
+/* TODO 2c: When JavaScript adds the class "food-coma" to <body>,
+   make the whole page look sleepy. Hint:
+     filter: blur(1.5px) grayscale(40%);
+     transform: rotate(-3deg);                                    */
+body.food-coma {
+filter: blur(1.5px) grayscale(40%);
+transform: rotate(-3deg);
+}
+
+body.food-coma .message {
+  color: #b00020;
+  font-weight: bold;
+  animation: wobble 1s infinite;
+}
+
+@keyframes wobble {
+  0%, 100% { transform: rotate(0deg); }
+  25%      { transform: rotate(-4deg); }
+  75%      { transform: rotate(4deg); }
+}

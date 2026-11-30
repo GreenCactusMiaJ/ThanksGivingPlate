@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Thanksgiving Plate Builder</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="card">
+    <h1>🦃 Thanksgiving Plate Builder</h1>
+    <p class="subtitle">Load up your plate... but don't slip into a food coma!</p>
+
+    <!-- The plate: JavaScript adds emojis here -->
+    <div id="plate" class="plate"></div>
+
+    <!-- Fullness meter -->
+    <div class="meter">
+      <div id="meter-fill" class="meter-fill"></div>
+    </div>
+    <p id="fullness-text" class="fullness-text">0 / 100</p>
+
+    <!-- Status message: JavaScript changes this -->
+    <p id="message" class="message">Your plate is empty. Grab some food!</p>
+
+    <!-- Food buttons -->
+    <section class="menu">
+      <button id="turkey-btn" class="food-btn">🍗 Turkey (+25)</button>
+      <button id="potato-btn" class="food-btn">🥔 Mashed Potatoes (+15)</button>
+      <button id="stuffing-btn" class="food-btn">🍞 Stuffing (+20)</button>
+      <button id="cranberry-btn" class="food-btn">🍒 Cranberry Sauce (+5)</button>
+      <button id="beans-btn" class="food-btn"> Beans (+5)</button>
+      <button id="pie-btn" class="food-btn"> Pumpkin (+30)</button>
+
+      <!-- TODO 1a: Add a button for Green Beans (+5).
+           Give it id="beans-btn" and class="food-btn" -->
+
+      <!-- TODO 1b: Add a button for Pumpkin Pie (+30).
+           Give it id="pie-btn" and class="food-btn" -->
+
+    </section>
+
+    <!-- TODO 1c: Add a reset button that says "🧽 Wash the Plate (Reset)".
+         Give it id="reset-btn" and class="reset-btn" -->
+         <button id="reset-btn" class="reset-btn"> Wash the Plate (Reset)</button>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
