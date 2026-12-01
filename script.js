@@ -47,7 +47,7 @@ function updateStatus() {
 
   // TODO 4b: Write an if / else if / else chain:
 
-  if (fullness = 0) {
+  if (fullness === 0) {
     message.textContent = "Your plate is empty. Grab some food!";
   } else if (fullness < 40) {
     message.textContent = "😋 Still hungry! Keep going.";
